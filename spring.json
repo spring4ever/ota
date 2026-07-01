@@ -1,1 +1,18 @@
-
+[
+  {
+    "datetime": 1782912209,
+    "files": [
+      {
+        "filename": "lineage-24.0-20260701-UNOFFICIAL-spring.zip",
+        "os_patch_level": "2026-07-01",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:5393:134381,payload.bin:5393:1183141388,payload_properties.txt:1183146839:156,apex_info.pb:2478:1481,care_map.pb:4006:1340,metadata:69:713,metadata.pb:850:1580",
+        "sha256": "13dca9ea2e4b6e6e03c1299073601f83eb9122d7d8a388405c32c5d829c816ef",
+        "size": 1183150275,
+        "url": "https://sourceforge.net/projects/niyush/files/spring/test/lineage-24.0-20260701-UNOFFICIAL-spring.zip/download"
+      }
+    ],
+    "type": "nightly",
+    "version": "24.0"
+  }
+]
